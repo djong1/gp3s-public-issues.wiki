@@ -1,4 +1,6 @@
 
+![coros settings (2)](https://github.com/djong1/gp3s/assets/109060128/f085b81e-05bc-4725-bfde-576a55f363f8)
+
 
 Please setup the Coros devices following the standard procedure provide by the manufacturer.  After you have successfully signed up for 
 the Coros platform you can connect this to GP3S, this is a one- time only setup procedure, when successfully connected every session recorded in WINDSURFING or SPEEDSURFING mode from your Coros will be pushed to GP3S. After that you can add gear, equipment, sessions details, etc with the normal posting procedure at GP3S.  To connect, please use this link -> https://www.gps-speedsurfing.com/mygps.aspx?mnu=mycoros  , or chose from “My Dashboard, My Coros” and proceed. Please be aware that only new sessions ( so after the connection has been setup)  are pushed from the Coros environment to GPS-Speedsurfing.com
