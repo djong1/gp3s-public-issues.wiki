@@ -4,7 +4,7 @@ the Coros platform you can connect this to GP3S, this is a one- time only setup 
 
 **Can I do a manual upload from my Coros watch to GPS-Speedsurfing.com ?**
 
-When you chose not to connect the platforms you have to manually upload the session, please export your track to .FIT and follow the standard upload procedure as described at GPS-Speedsurfing.com . Only the export to .FIT contains the advanced speed algorithms developed by Coros and GP3S, export to .GPX does not have this filtering and has a higher change to contain track errors. For the best and most accurate results we advise you to use the automated synchronization procedure as described above. 
+When you chose not to connect the platforms you have to manually upload the session, please export your track to .FIT and follow the standard upload procedure as described at GPS-Speedsurfing.com . Only the export to .FIT contains the advanced speed algorithms developed by Coros and GP3S, export to .GPX does not have this filtering and has a higher chance to contain track errors. For the best and most accurate results we advise you to use the automated synchronization procedure as described above. 
 
 Are there any specific settings / install needed before using the Coros  ?
 
