@@ -6,3 +6,5 @@ Afterwards please use the .gpx extension to post your session. We recommend to u
 To setup the auto-sync with GPS-Speedsurfing and Garmin Connect just jump to 
 
 My Dashboard, My Items, My Devices and select the Garmin Connect logo, and follow the procedure as described on the screen
+
+(https://www.gps-speedsurfing.com/mygps.aspx?mnu=mydevices) 
