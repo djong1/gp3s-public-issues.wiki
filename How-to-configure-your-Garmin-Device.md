@@ -5,4 +5,4 @@ To use the auto-sync feature between Garmin Connect and GPS-Speedsurfing.com , y
 We recommend to use this app -> https://apps.garmin.com/en-US/apps/9f6d617d-0a35-49f8-ac68-1dff9d04054e 
 (or its subsidaires listed here -> https://apps.garmin.com/en-US/search?keyword=GPSTC&device=&deviceLimit=&appType=&sort=&start=0&count=30 )
 
-When you use manual upload, please use .GPX as format , for more info about posting please check out our online video’s here -> https://www.youtube.com/channel/UCITyvHLwXZAMjMGsrcJ33Xw 
+When you use manual upload, please use .FIT as format , for more info about posting please check out our online video’s here -> https://www.youtube.com/channel/UCITyvHLwXZAMjMGsrcJ33Xw 
